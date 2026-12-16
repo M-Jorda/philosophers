@@ -4,6 +4,7 @@ dir_bonus:
 	@mkdir -p $(DIR_OBJ)
 
 $(NAME_BNS):	$(OBJ)
+	@mkdir -p ./output
 	@$(CC) $(CFLAGS) -o ./output/$@ $(OBJ)
 	@$(PRINT) $(BANNER_BNS)
 
